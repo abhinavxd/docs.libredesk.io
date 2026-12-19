@@ -225,6 +225,16 @@ If a contact leaves the live chat before the conversation is finished, libredesk
 Replies to the email thread are added back to the same live chat conversation.
 
 
+## Mobile apps
+
+To add live chat to a mobile app, use a community SDK built on the [Widget API](/api-reference/widget-api). These SDKs are maintained by their authors, not by the libredesk team.
+
+| Platform | Package | Repository |
+| --- | --- | --- |
+| Flutter (iOS, Android, web) | [`libredesk_flutter`](https://pub.dev/packages/libredesk_flutter) | [kheona-lab/libredesk-flutter](https://github.com/kheona-lab/libredesk-flutter) |
+
+Identity verification works as on the website: your server signs the user's JWT and the app passes it to the SDK. The inbox's widget settings, office hours, proactive messages, help articles and CSAT surveys apply to the app too.
+
 ## Security
 
 These settings are under **Setup → Security**.
