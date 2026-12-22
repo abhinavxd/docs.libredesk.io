@@ -299,6 +299,10 @@ server {
     server_name your-domain.com;
     client_max_body_size 30M;
 
+    # libredesk sends responses uncompressed. Nginx compresses the text ones.
+    gzip on;
+    gzip_types text/plain text/csv text/css text/javascript application/javascript application/json image/svg+xml;
+
     location / {
         proxy_pass http://localhost:9000;
         proxy_http_version 1.1;
